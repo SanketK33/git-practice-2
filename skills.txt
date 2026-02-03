@@ -4,3 +4,9 @@ Frontend:
 HTML
 CSS
 JavaScript
+=======
+Backend:
+Java
+Spring Boot
+MySQL
+
