@@ -1,2 +1,6 @@
 My Skills
 ---------
+Backend:
+Java
+Spring Boot
+MySQL
